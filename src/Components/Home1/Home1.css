@@ -1,0 +1,99 @@
+
+body {
+  background-color: rgb(3, 3, 50);
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.konteyner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.title {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.setka {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px; 
+}
+.ota {
+  background-color: rgb(3, 3, 65);
+  border-radius: 12px; 
+  color: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+  margin-top: 100px;
+}
+
+.ota:hover {
+  transform: translateY(-5px); 
+}
+
+
+.noutbuk-rasm {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; 
+}
+
+
+.info {
+  padding: 20px;
+}
+
+.info h2 {
+  margin-top: 0;
+  font-size: 1.4rem;
+  color: #00d2ff; 
+}
+
+.info p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+}
+
+.narx {
+  font-size: 1.5rem;
+  color: red; 
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+.inp__ota{
+  width: 200px;
+  height: 40px;
+  display: flex;
+  gap: 50px;
+  border-radius: 5px;
+  margin-left: 300px;
+  margin-top: 15px;
+}
+.inp2__box{
+    width: 200px;
+  height: 40px;
+  display: flex;
+  gap: 50px;
+  border-radius: 5px;
+  margin-left: 300px;
+  margin-top: 10px;
+}
+.btn{
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  margin-left: 620px;
+  margin-top: 30px;
+  color: white;
+  background-color: green;
+  border: none;
+}

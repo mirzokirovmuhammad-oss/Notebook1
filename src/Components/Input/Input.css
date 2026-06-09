@@ -1,0 +1,44 @@
+.input_card {
+    
+    align-items: start;
+    gap: 20px;
+    padding: 30px;
+}
+
+input {
+    padding: 5px 0px;
+}
+
+::placeholder {
+    padding-left: 10px;
+}
+
+.inp__box {
+    width: 200px;
+    height: 40px;
+    display: flex;
+    gap: 50px;
+    border-radius: 5px;
+    margin-left: 300px;
+    margin-top: 15px;
+}
+
+.inp__box2 {
+    width: 200px;
+    height: 40px;
+    display: flex;
+    gap: 50px;
+    border-radius: 5px;
+    margin-left: 300px;
+    margin-top: 10px;
+}
+.btn{
+  width: 180px;
+  height: 40px;
+  border-radius: 5px;
+  margin-left: 620px;
+  margin-top: 30px;
+  color: white;
+  background-color: green;
+  border: none;
+}

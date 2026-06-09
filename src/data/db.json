@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "name": "M4 pro",
+      "avatar": "https://techcrunch.com/wp-content/uploads/2023/11/CMC_7492.jpg",
+      "inch": 14.2,
+      "memory": "Ozu 18GB DDR5",
+      "ssd": "512",
+      "gpu": "16",
+      "cycle": 97,
+      "price": "1299",
+      "id": "1"
+    },
+    {
+      "name": "M3 Air",
+      "avatar": "https://media.cnn.com/api/v1/images/stellar/prod/apple-macbook-air-m3-cnnu-lead-options-8.jpg?c=original",
+      "inch": 13.3,
+      "memory": "Ozu 8GB DDR5",
+      "ssd": 256,
+      "gpu": 8,
+      "cycle": 99,
+      "price": 745,
+      "id": "2"
+    },
+    {
+      "name": "m5pro",
+      "avatar": "https://cdn.mos.cms.futurecdn.net/VsW9tmQdn7pFz3xQBGDfWb.jpg",
+      "inch": 13.3,
+      "memory": "Ozu 8GB DDR5",
+      "ssd": 512,
+      "gpu": "17",
+      "cycle": 94,
+      "price": 549,
+      "id": "3"
+    },
+    {
+      "name": "M2 pro",
+      "avatar": "https://techcrunch.com/wp-content/uploads/2022/06/CMC_1384.jpg",
+      "inch": 13.3,
+      "memory": "Ozu 8GB DDR5",
+      "ssd": 512,
+      "gpu": 10,
+      "cycle": 100,
+      "price": 799,
+      "id": "4"
+    },
+    {
+      "name": "M4 Air",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBxDeOJWkprJvrbKNfb2bYL9v8vQR_1Vzl4w&s",
+      "inch": 15,
+      "memory": "Ozu 8GB DDR5",
+      "ssd": 256,
+      "gpu": 10,
+      "cycle": 100,
+      "price": 930,
+      "id": "5"
+    },
+    {
+      "name": "M1 pro",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREtwqlL48xg1Q9Eu9x2BLT0x9mw0FCLT3pyw&s",
+      "inch": 16,
+      "memory": "Ozu 16GB DDR5",
+      "ssd": 1,
+      "gpu": 16,
+      "cycle": 100,
+      "price": 1199,
+      "id": "6"
+    },
+    {
+      "name": "M3 pro",
+      "avatar": "https://www.notebookcheck.net/fileadmin/Notebooks/Apple/MacBook_Pro_14_2023_M3_Max/IMG_1008.JPG",
+      "inch": 13.3,
+      "memory": "Ozu 32GB DDR5",
+      "ssd": 16,
+      "gpu": 16,
+      "cycle": 95,
+      "price": 1299,
+      "id": "7"
+    },
+    {
+      "name": "Air 2020",
+      "avatar": "https://cdn.mos.cms.futurecdn.net/5yJDoXZecZ8JcsEbxvDSrE.jpg",
+      "inch": 13.3,
+      "memory": "Ozu 32GB DDR5",
+      "ssd": 512,
+      "gpu": 1.5,
+      "cycle": 77,
+      "price": 360,
+      "id": "8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
